@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #E07A1E;
+  --color-brand-primary-hover: #C86813;
+  --color-brand-secondary: #2B5A88;
+  --color-brand-secondary-hover: #1E4468;
+  --color-brand-secondary-light: #EBF3FA;
+  --color-brand-dark: #0F172A;
+  --color-brand-dark-card: #1E293B;
+  --color-brand-accent: #D97706;
+  --color-brand-bg: #FAFAFA;
+  --color-brand-subtle: #F1F5F9;
+  --color-brand-border: #E2E8F0;
+  --color-brand-muted: #64748B;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Onest', 'Geist', 'Inter', sans-serif;
+  --font-serif: 'Noto Serif', Georgia, serif;
+}
+
+@layer base {
+  :root {
+    --color-primary: #E07A1E;
+    --color-primary-hover: #C86813;
+    --color-secondary: #2B5A88;
+    --color-secondary-hover: #1E4468;
+    --color-dark: #0F172A;
+    --color-dark-card: #1E293B;
+    --color-bg: #FAFAFA;
+    --color-border: #E2E8F0;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Onest', 'Inter', sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-serif-italic {
+    font-family: 'Noto Serif', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Glassmorphism & Micro-animations */
+.glass-header {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark-glass-card {
+  background: rgba(30, 41, 59, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive Fluid Typography Clamps */
+.heading-hero {
+  font-size: clamp(2.35rem, 5vw, 4.25rem);
+  line-height: 1.08;
+}
+
+.heading-section {
+  font-size: clamp(1.85rem, 3.5vw, 3rem);
+  line-height: 1.15;
+}
+
+.eyebrow-text {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  color: #E07A1E;
+}
+
+/* Jurisvia Card Hover Animation Effect */
+.jurisvia-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.jurisvia-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Button Micro-Interactions */
+.btn-jurisvia-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.75rem;
+  background-color: #0F172A;
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
+
+.btn-jurisvia-primary:hover {
+  background-color: #E07A1E;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(224, 122, 30, 0.25);
+}
+
+.btn-jurisvia-amber {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.75rem;
+  background-color: #E07A1E;
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(224, 122, 30, 0.2);
+}
+
+.btn-jurisvia-amber:hover {
+  background-color: #C86813;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(224, 122, 30, 0.35);
+}
+
+.btn-jurisvia-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.75rem;
+  background-color: #ffffff;
+  color: #0F172A;
+  border: 1px solid #E2E8F0;
+  font-weight: 500;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-jurisvia-secondary:hover {
+  border-color: #E07A1E;
+  color: #E07A1E;
+  transform: translateY(-2px);
+}
